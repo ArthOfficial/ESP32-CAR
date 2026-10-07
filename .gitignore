@@ -1,0 +1,6 @@
+.tools/
+build/
+test-results/
+__pycache__/
+*.zip
+ESP32Car-Arduino.zip
