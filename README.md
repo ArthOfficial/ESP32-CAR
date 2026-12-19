@@ -1,5 +1,13 @@
 <div align="center">
 
+![ESP32-CAR Hero Banner](./docs/images/hero-banner.jpg)
+
+> **Autonomous & Wi-Fi controlled ESP32 smart rover featuring L298N motor control, TFmini-S LiDAR obstacle avoidance, and real-time distance telemetry.**
+
+</div>
+
+<div align="center">
+
 # TRAIL / 32
 
 ### ESP32-powered RC rover with real-time LiDAR safety, GPS diagnostics, and a phone-first control console
